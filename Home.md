@@ -57,12 +57,14 @@ The levels will be short minigames with space backgrounds. Each level will have 
 - acquire and edit sprites
 - brainstorm 
 * Week 2
-- think about music/sound effects
 - acquire and edit sprites
 - create minigames
 * Week 3
 - create the last of the 10 minigames
 * Week 4
+- think about music/sound effects
+- polish game
 * Week 5
+- polish game
 
 ***
