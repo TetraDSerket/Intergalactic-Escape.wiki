@@ -5,7 +5,7 @@ Welcome to the Intergalactic-Escape wiki!
 ## Objective
 
 * 
-Intergalactic-Escape will be a minigame series wherein users will play as a thief who must navigate a series of challenges in space in order to escape the Intergalactic Police. This will //hopefully// appeal to users of all ages with its simple challenges and engaging concept. Follow a simple storyline to unlock levels that you can play in Endless Mode. //too much scope?// //version 2// New scenarios appear based on how many levels you have played total (they don't all appear at once?)
+Intergalactic-Escape will be a minigame series wherein users will play as a thief who must navigate a series of challenges in space in order to escape the Intergalactic Police. This will appeal to users of all ages with its simple challenges and engaging concept. New scenarios appear based on how many levels you have played total.
 
 ***
 
@@ -39,20 +39,30 @@ The levels will be short minigames with space backgrounds. Each level will have 
 
 ### Scenes
 - One scene for each minigame
-- MainScene: Menu with story mode/endless mode
-- 
+- MainScene: Menu with play button and high score button
+- high score screen
+- transition screen for between games
 
 
 ### Classes/CCBs
 - will need different classes and CCBs for every level
+- buttons for play and high score screen access
 
 ***
 
 ## MVP Milestones
 
 * Week 1
-    * Finalize MVP
-    * Have Phoebe complete drawings
-    * Review 'Hoppy Bunny' tutorial
+- start work on base for minigames
+- acquire and edit sprites
+- brainstorm 
+* Week 2
+- think about music/sound effects
+- acquire and edit sprites
+- create minigames
+* Week 3
+- create the last of the 10 minigames
+* Week 4
+* Week 5
 
 ***
